@@ -1,0 +1,26 @@
+*{
+    background-color: rgb(123, 218, 86);
+    
+}
+nav{
+    background-color: rgb(211, 26, 69);
+    text-align: center;
+    border: 10px;
+    padding: auto;
+}
+
+
+
+li
+{
+    display: inline-block;
+    border: 5px solid rgb(227, 165, 73);
+    padding: 10px;
+    margin: 3px;
+    width: 150px;
+    height: 2%;
+   color: saddlebrown;
+    
+   
+  
+}
